@@ -1,5 +1,8 @@
 # Carotenoids Genetics
-Analysis code for "Genetic ancestry and genotype-by-diet interactions shape plasma carotenoid metabolism in humans" (Han, Mwesigwa, Wu, Jilcott Pitts, Moran, Hanchard) & 
+Analysis code for 
+
+"Genetic ancestry and genotype-by-diet interactions shape plasma carotenoid metabolism in humans" & 
+
 "Circulating composition, host biology, and ancestry-aware genetics shape a noninvasive carotenoid biomarker"
 
 
