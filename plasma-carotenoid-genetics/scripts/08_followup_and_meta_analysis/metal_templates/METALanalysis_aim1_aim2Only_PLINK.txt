@@ -1,0 +1,50 @@
+#THIS SCRIPT EXECUTES AN ANALYSIS OF TWO STUDIES - aim1 and aim2Only - PLINK
+#THE RESULTS FOR EACH STUDY ARE STORED IN FILES Inputfile1.txt THROUGH Inputfile8.txt
+
+# UNCOMMENT THE NEXT LINE TO ENABLE GenomicControl CORRECTION
+# GENOMICCONTROL ON
+
+# === DESCRIBE AND PROCESS THE FIRST INPUT FILE ===
+MARKER SNP
+WEIGHT NMISS
+EFFECT BETA
+STDERR SE
+PVALUE P
+
+# @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_SerumalphaCarotene.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_serumcarotenoid.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_Serumcryptoxanthin.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_Serumlutein_zeaxanthin.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_beta_Carotene.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_Lycopene.covar_mds_c2.assoc.linear.add
+PROCESS @PROJECT_DIR@/Imputation/plinkout/MIS/Merged_MIS_Rsq03_SNPClean_SampleClean.skincarotenoid.covar_mds_c2.assoc.linear.add
+
+
+# === THE SECOND INPUT FILE HAS THE SAME FORMAT AND CAN BE PROCESSED IMMEDIATELY ===
+MARKER SNP
+WEIGHT NMISS
+EFFECT BETA
+STDERR SE
+PVALUE P
+
+# @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_SerumalphaCarotene.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_serumcarotenoid.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_Serumcryptoxanthin.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_Serumlutein_zeaxanthin.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_beta_Carotene.covar_mds_c2.assoc.linear.add
+# @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_Lycopene.covar_mds_c2.assoc.linear.add
+PROCESS @PROJECT_DIR@/Imputation_aim2/plinkout/MIS/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.skincarotenoid.covar_mds_c2.assoc.linear.add
+
+
+# === CARRY OUT AN INTERIM ANALYSIS OF THE FIRST FOUR FILES ===
+# OUTFILE ./aim1_aim2Only/MetaAnalysis_MIS_PLINK_covar_mds_c2_log2_SerumalphaCarotene_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_PLINK_covar_mds_c2_log2_serumcarotenoid_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_PLINK_covar_mds_c2_log2_Serumcryptoxanthin_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_PLINK_covar_mds_c2_log2_Serumlutein_zeaxanthin_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_PLINK_covar_mds_c2_log2_SerumTotal_beta_Carotene_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_PLINK_covar_mds_c2_log2_SerumTotal_Lycopene_aim1_aim2Only.tbl
+OUTFILE MetaAnalysis_MIS_PLINK_covar_mds_c2_skincarotenoid_aim1_aim2Only_ .tbl
+
+
+VERBOSE ON
+ANALYZE 

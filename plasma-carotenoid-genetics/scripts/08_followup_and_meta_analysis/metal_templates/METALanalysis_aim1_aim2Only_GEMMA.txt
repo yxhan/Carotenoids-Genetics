@@ -1,0 +1,49 @@
+#THIS SCRIPT EXECUTES AN ANALYSIS OF TWO STUDIES - aim1 and aim2Only - GEMMA
+#THE RESULTS FOR EACH STUDY ARE STORED IN FILES Inputfile1.txt THROUGH Inputfile8.txt
+
+# UNCOMMENT THE NEXT LINE TO ENABLE GenomicControl CORRECTION
+# GENOMICCONTROL ON
+
+# === DESCRIBE AND PROCESS THE FIRST INPUT FILE ===
+MARKER rs
+DEFAULTWEIGHT 207
+ALLELE allele1 allele0
+EFFECT beta
+STDERR se
+PVALUE p_lrt
+
+# @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_SerumalphaCarotene.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_serumcarotenoid.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_Serumcryptoxanthin.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_Serumlutein_zeaxanthin.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_beta_Carotene.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_Lycopene.covar2.lmm.assoc.txt
+PROCESS @PROJECT_DIR@/Imputation/output/Merged_MIS_Rsq03_SNPClean_SampleClean.skincarotenoid.covar2.lmm.assoc.txt
+
+# === THE SECOND INPUT FILE HAS THE SAME FORMAT AND CAN BE PROCESSED IMMEDIATELY ===
+MARKER rs
+DEFAULTWEIGHT 113
+ALLELE allele1 allele0
+EFFECT beta
+STDERR se
+PVALUE p_lrt
+
+# @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_SerumalphaCarotene.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_serumcarotenoid.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_Serumcryptoxanthin.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_Serumlutein_zeaxanthin.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_beta_Carotene.covar2.lmm.assoc.txt
+# @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.log2_SerumTotal_Lycopene.covar2.lmm.assoc.txt
+PROCESS @PROJECT_DIR@/Imputation_aim2/output/Merged_A2_MIS_Rsq03_SNPClean_SampleClean.skincarotenoid.covar2.lmm.assoc.txt
+
+# === CARRY OUT AN INTERIM ANALYSIS OF THE FIRST FOUR FILES ===
+# OUTFILE ./aim1_aim2Only/MetaAnalysis_MIS_GEMMA_covar2_log2_SerumalphaCarotene_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_GEMMA_covar2_log2_serumcarotenoid_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_GEMMA_covar2_log2_Serumcryptoxanthin_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_GEMMA_covar2_log2_Serumlutein_zeaxanthin_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_GEMMA_covar2_log2_SerumTotal_beta_Carotene_aim1_aim2Only.tbl
+# OUTFILE MetaAnalysis_MIS_GEMMA_covar2_log2_SerumTotal_Lycopene_aim1_aim2Only.tbl
+OUTFILE MetaAnalysis_MIS_GEMMA_covar2_skincarotenoid_aim1_aim2Only.tbl
+
+VERBOSE ON
+ANALYZE 

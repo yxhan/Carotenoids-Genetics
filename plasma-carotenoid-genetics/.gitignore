@@ -1,0 +1,35 @@
+# ---- never commit data or credentials ----
+config/config.sh
+*.bed
+*.bim
+*.fam
+*.ped
+*.map
+*.vcf
+*.vcf.gz
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.mds
+*.grm*
+*.hsq
+*.rds
+*.RData
+*.Rhistory
+.Rapp.history
+.DS_Store
+/supporting_files/
+/PLINK_output*/
+/Imputation*/
+/plots/
+/plots_skin/
+/plots_pdf/
+/results/
+/logs/
+/output/
+/plinkout/
+*.xlsx
+# synthetic test files are safe to commit
+!tests/synthetic/**/*.xlsx
+!tests/synthetic/**/*.mds

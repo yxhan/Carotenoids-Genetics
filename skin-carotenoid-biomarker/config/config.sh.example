@@ -1,0 +1,14 @@
+# Copy this file to config/config.sh and edit. config/config.sh is git-ignored.
+# Every bash script in this repository sources config/config.sh (if present);
+# every R script reads the same names from environment variables (Sys.getenv).
+# To use with R:   set -a; source config/config.sh; set +a; Rscript scripts/...
+set -a
+REPO_ROOT=/path/to/this/repository       # lets staged scripts find this config
+PROJECT_DIR=/path/to/project_root          # root working directory holding data + intermediate results
+CAROT_WORKDIR="${PROJECT_DIR}"             # directory R plotting scripts setwd() into (same layout as PROJECT_DIR)
+TARGETED_SEQ_DIR=/path/to/targeted_seq     # AmpliSeq FASTQ / BAM / VCF (plasma repository only)
+TOOLS_DIR=/path/to/tools                   # checkVCF, gotcloud/vcfCooker, ... (plasma repository only)
+REF_DIR=/path/to/reference                 # 1000 Genomes phase 3, GRCh37/GRCh38 genomes, dbSNP
+CONDA_DIR=/path/to/conda                   # python2 environment used by checkVCF
+LAB_DIR=/path/to/lab_dir                   # fallback for any remaining site-specific path
+set +a

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Genetic ancestry and genotype-by-diet interactions shape plasma carotenoid metabolism in humans"
+authors:
+  - family-names: Han
+    given-names: Yixing
+  - family-names: Mwesigwa
+    given-names: Savannah
+  - family-names: Wu
+    given-names: Qiang
+  - family-names: Jilcott Pitts
+    given-names: Stephanie B.
+  - family-names: Moran
+    given-names: Nancy E.
+  - family-names: Hanchard
+    given-names: Neil A.
+# TODO(authors): add DOI of the paper and a Zenodo DOI for this repository release
+repository-code: "https://github.com/TODO-ORG/plasma-carotenoid-genetics"
+license: MIT
